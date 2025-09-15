@@ -23,6 +23,7 @@ export
     Butterworth,
     Henderson,
     # DSP exports
+    FilterType,
     Lowpass,
     Highpass,
     Bandpass,
